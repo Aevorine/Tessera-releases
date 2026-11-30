@@ -4,7 +4,9 @@ Click a desktop clipboard history entry to copy its full stored content and show
 
 Received files are one click away: use **Open folder** on Devices & sync or beside the save location. The Android phone/tablet companion opens the selected folder in Files, with an in-app file browser when a system file manager cannot display it.
 
-Download the signed Windows portable application or installer from [GitHub Releases](https://github.com/Aevorine/Tessera/releases/latest). Version 0.1.62 uses this repository for application updates by default and can be switched to the [Tessera-releases](https://github.com/Aevorine/Tessera-releases) mirror in Settings. Downloads use 16 concurrent range connections, adaptive chunks and resume records, routed through the Windows system proxy when one is configured. There is no application bandwidth cap; throughput depends on your connection and GitHub's CDN. Releases retain the latest two versions. This release was verified end to end on its new paths before packaging.
+Download the signed Windows portable application or installer from [GitHub Releases](https://github.com/Aevorine/Tessera/releases/latest). Version 0.1.63 uses this repository for application updates by default and can be switched to the [Tessera-releases](https://github.com/Aevorine/Tessera-releases) mirror in Settings. Downloads use 16 concurrent range connections, adaptive chunks and resume records, routed through the Windows system proxy when one is configured. There is no application bandwidth cap; throughput depends on your connection and GitHub's CDN. Releases retain the latest two versions. This release was verified end to end on its new paths before packaging.
+
+0.1.63 fixes devices on one Wi-Fi that mix IPv4 and IPv6. Tessera now notices when the provider changes the IPv6 prefix and reconnects at once, remembers IPv4 and IPv6 addresses separately so a rotating IPv6 address can no longer push out a phone's home IPv4 address, dials addresses on this network first, and says plainly when a device accepted the connection but its app was paused by the system instead of asking you to re-pair. Device details show the current address with an IPv4 / IPv6 tag and can clear addresses that are no longer on this network; scanning and typing an address work over IPv6 too. See the [0.1.63 release notes](docs/release-notes-v0.1.63.md).
 
 0.1.62 makes Tessera fast on a USB stick and lets your other devices open your files. Containers on a USB stick, SD card or hard disk decrypt into a local workspace on this PC, so the plaintext never touches the stick; returning an unchanged folder writes nothing to the stick, and a changed one replaces the container atomically (449 MB, 1,500 files: decrypting 212.7 s to 11.0 s, encrypting and deleting the plaintext 59.2 s to 21.3 s). **Settings → Account → Identity and devices** exports your identity as a file sealed with a one-time transfer code; another PC imports it, or links it next to its own, and then opens every file you encrypted, including containers already on your stick. The progress list shows speed and time left. See the [0.1.62 release notes](docs/release-notes-v0.1.62.md).
 
@@ -35,7 +37,7 @@ toolbox of the small utilities Windows buries several clicks deep.
 Nothing is uploaded, nothing phones home, and nothing leaves your machine unless you
 explicitly configure it to.
 
-> Status: `0.1.62`, under active development. Windows 10/11 x64 only — several features
+> Status: `0.1.63`, under active development. Windows 10/11 x64 only — several features
 > (Windows Hello, shell integration, global file hotkeys) are bound to Windows APIs.
 
 ---
