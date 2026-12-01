@@ -4,7 +4,9 @@ Click a desktop clipboard history entry to copy its full stored content and show
 
 Received files are one click away: use **Open folder** on Devices & sync or beside the save location. The Android phone/tablet companion opens the selected folder in Files, with an in-app file browser when a system file manager cannot display it.
 
-Download the signed Windows portable application or installer from [GitHub Releases](https://github.com/Aevorine/Tessera/releases/latest). Version 0.1.64 uses this repository for application updates by default and can be switched to the [Tessera-releases](https://github.com/Aevorine/Tessera-releases) mirror in Settings. Downloads use 16 concurrent range connections, adaptive chunks and resume records, routed through the Windows system proxy when one is configured. There is no application bandwidth cap; throughput depends on your connection and GitHub's CDN. Releases retain the latest two versions. This release was verified end to end on its new paths before packaging.
+Download the signed Windows portable application or installer from [GitHub Releases](https://github.com/Aevorine/Tessera/releases/latest). Version 0.1.65 uses this repository for application updates by default and can be switched to the [Tessera-releases](https://github.com/Aevorine/Tessera-releases) mirror in Settings. Downloads use 16 concurrent range connections, adaptive chunks and resume records, routed through the Windows system proxy when one is configured. There is no application bandwidth cap; throughput depends on your connection and GitHub's CDN. Releases retain the latest two versions. This release was verified end to end on its new paths before packaging.
+
+0.1.65 keeps devices on one Wi-Fi on TCP in two cases 0.1.64 missed: a device whose usual port was taken now moves to a port where both UDP and TCP are free instead of accepting only QUIC, and a connection that a proxy or VPN in TUN mode fakes for an address no longer on the network is dropped at once instead of waiting 10 seconds and blaming the other device. See the [0.1.65 release notes](docs/release-notes-v0.1.65.md).
 
 0.1.64 makes transfers between devices on one Wi-Fi several times faster. A connection that landed on QUIC now switches to TCP by itself when idle and before a send (to a phone about 7 MB/s on the wire becomes about 17 MB/s), and the Android app saves a received folder into your chosen folder without slowing down file by file. PC to phone: a 200 MiB file 41.7 s → 12.7 s, 100 small files 125 s → 7.7 s. See the [0.1.64 release notes](docs/release-notes-v0.1.64.md).
 
@@ -39,7 +41,7 @@ toolbox of the small utilities Windows buries several clicks deep.
 Nothing is uploaded, nothing phones home, and nothing leaves your machine unless you
 explicitly configure it to.
 
-> Status: `0.1.64`, under active development. Windows 10/11 x64 only — several features
+> Status: `0.1.65`, under active development. Windows 10/11 x64 only — several features
 > (Windows Hello, shell integration, global file hotkeys) are bound to Windows APIs.
 
 ---
