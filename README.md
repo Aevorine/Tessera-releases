@@ -4,7 +4,9 @@ Click a desktop clipboard history entry to copy its full stored content and show
 
 Received files are one click away: use **Open folder** on Devices & sync or beside the save location. The Android phone/tablet companion opens the selected folder in Files, with an in-app file browser when a system file manager cannot display it.
 
-Download the signed Windows portable application or installer from [GitHub Releases](https://github.com/Aevorine/Tessera/releases/latest). Version 0.1.68 uses this repository for application updates by default and can be switched to the [Tessera-releases](https://github.com/Aevorine/Tessera-releases) mirror in Settings. Downloads use 16 concurrent range connections, adaptive chunks and resume records, routed through the Windows system proxy when one is configured. There is no application bandwidth cap; throughput depends on your connection and GitHub's CDN. Releases retain the latest two versions. This release was verified end to end on its new paths before packaging.
+Download the signed Windows portable application or installer from [GitHub Releases](https://github.com/Aevorine/Tessera/releases/latest). Version 0.1.69 uses this repository for application updates by default and can be switched to the [Tessera-releases](https://github.com/Aevorine/Tessera-releases) mirror in Settings. Downloads use 16 concurrent range connections, adaptive chunks and resume records, routed through the Windows system proxy when one is configured. There is no application bandwidth cap; throughput depends on your connection and GitHub's CDN. Releases retain the latest two versions. This release was verified end to end on its new paths before packaging.
+
+0.1.69 fixes copying an image while two devices are connected: one of them sometimes never got it, with "The process cannot access the file because it is being used by another process" in History. History also gains search suggestions (source apps, types, domains, code languages, with counts), saved searches, highlighted matches and a category bar with sub-categories, a source-app filter and Alt+0…9. See the [0.1.69 release notes](docs/release-notes-v0.1.69.md).
 
 0.1.68 gets a device that reconnected on the slower QUIC carrier back on TCP within about half a minute instead of five: a switch tries up to three of the other device's addresses, and a failed one is retried after 30 seconds, 1 and 2 minutes. See the [0.1.68 release notes](docs/release-notes-v0.1.68.md).
 
@@ -47,7 +49,7 @@ toolbox of the small utilities Windows buries several clicks deep.
 Nothing is uploaded, nothing phones home, and nothing leaves your machine unless you
 explicitly configure it to.
 
-> Status: `0.1.68`, under active development. Windows 10/11 x64 only — several features
+> Status: `0.1.69`, under active development. Windows 10/11 x64 only — several features
 > (Windows Hello, shell integration, global file hotkeys) are bound to Windows APIs.
 
 ---
