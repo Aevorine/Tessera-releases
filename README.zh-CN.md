@@ -4,15 +4,15 @@
 
 Windows 客户端提供本地加密金库、文件管理、密码管理、笔记和剪贴板历史。Android 手机和平板可以与电脑配对，同步剪贴板、收发文件。
 
-## 下载 0.1.72
+## 下载 0.1.73
 
 | 平台 | 下载 | 用途 |
 |---|---|---|
-| Windows x64 | [Tessera.Setup.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.72/Tessera.Setup.exe) | 首次安装或原位升级 |
-| Windows x64 | [Tessera.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.72/Tessera.exe) | 免安装 |
-| Android 8 及以上 | [Tessera-CrossDevice-0.1.72.apk](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.72/Tessera-CrossDevice-0.1.72.apk) | 手机与平板 |
+| Windows x64 | [Tessera.Setup.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.73/Tessera.Setup.exe) | 首次安装或原位升级 |
+| Windows x64 | [Tessera.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.73/Tessera.exe) | 免安装 |
+| Android 8 及以上 | [Tessera-CrossDevice-0.1.73.apk](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.73/Tessera-CrossDevice-0.1.73.apk) | 手机与平板 |
 
-[更新内容](docs/release-notes-v0.1.72.md) · [校验清单与自建汇合点服务端](https://github.com/Aevorine/Tessera-releases/releases/tag/v0.1.72)
+[更新内容](docs/release-notes-v0.1.73.md) · [校验清单与自建汇合点服务端](https://github.com/Aevorine/Tessera-releases/releases/tag/v0.1.73)
 
 ## 快速操作
 
