@@ -4,15 +4,15 @@
 
 A local encrypted workspace for Windows with a companion app for Android phones and tablets. Manage files, passwords, notes and clipboard history, pair devices, and send files or clipboard items across devices.
 
-## Download 0.1.73
+## Download 0.1.74
 
 | Platform | File | Use |
 |---|---|---|
-| Windows x64 | [Tessera.Setup.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.73/Tessera.Setup.exe) | Install or upgrade in place |
-| Windows x64 | [Tessera.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.73/Tessera.exe) | Portable |
-| Android 8+ | [Tessera-CrossDevice-0.1.73.apk](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.73/Tessera-CrossDevice-0.1.73.apk) | Phones and tablets |
+| Windows x64 | [Tessera.Setup.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.74/Tessera.Setup.exe) | Install or upgrade in place |
+| Windows x64 | [Tessera.exe](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.74/Tessera.exe) | Portable |
+| Android 8+ | [Tessera-CrossDevice-0.1.74.apk](https://github.com/Aevorine/Tessera-releases/releases/download/v0.1.74/Tessera-CrossDevice-0.1.74.apk) | Phones and tablets |
 
-[Release notes](docs/release-notes-v0.1.73.md) · [Checksums and self-hosting downloads](https://github.com/Aevorine/Tessera-releases/releases/tag/v0.1.73)
+[Release notes](docs/release-notes-v0.1.74.md) · [Checksums and self-hosting downloads](https://github.com/Aevorine/Tessera-releases/releases/tag/v0.1.74)
 
 ## Quick access
 
