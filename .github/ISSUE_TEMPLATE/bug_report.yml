@@ -25,7 +25,7 @@ body:
     id: version
     attributes:
       label: Tessera version
-      description: Settings → About, or the filename of the installer you ran.
+      description: Copy just the version number from About or App updates.
       placeholder: "0.1.0"
     validations:
       required: true
@@ -35,9 +35,9 @@ body:
     attributes:
       label: How it was installed
       options:
-        - Installer (Tessera-Setup.exe)
+        - Installer (Tessera.Setup.exe)
         - Portable (Tessera.exe)
-        - Android APK
+        - Built from source
         - Android companion app
     validations:
       required: true
@@ -60,6 +60,8 @@ body:
         - PC cleanup - installed software, registry
         - PC cleanup - toolbox
         - Unlocking / setup
+        - Tray, shortcuts or navigation
+        - Performance and diagnostics
         - Updates
         - Something else
     validations:
@@ -77,8 +79,8 @@ body:
     attributes:
       label: Diagnostic log
       description: |
-        Settings → Diagnostics → Copy. It records events, not contents — but read it
-        before pasting, and remove anything you would rather not publish.
+        Share only event names, counts and rounded timings. Remove personal details,
+        device names and paths. Never attach your logs, database or vault.
       render: text
 
   - type: checkboxes
